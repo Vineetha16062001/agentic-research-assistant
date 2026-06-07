@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: agentic-research-assistant
+message: "Planner + executor + critic agent loop for research tasks; trajectory-level eval bench."
+authors: [{family-names: "Rangineni", given-names: "Vineetha"}]
+date-released: "2025-10-12"
+version: "0.6.0"
+license: "MIT"
+url: "https://github.com/Vineetha16062001/agentic-research-assistant"

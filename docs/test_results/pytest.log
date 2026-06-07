@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.13.3, pytest-9.0.3, pluggy-1.6.0 -- /Users/mani/Projects/vineetha-portfolio/projects/agentic-research-assistant/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/mani/Projects/vineetha-portfolio/projects/agentic-research-assistant
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 13 items
+
+tests/test_agents.py::test_single_shot_returns_trajectory PASSED         [  7%]
+tests/test_agents.py::test_react_uses_tools PASSED                       [ 15%]
+tests/test_agents.py::test_plan_act_succeeds_on_arithmetic PASSED        [ 23%]
+tests/test_agents.py::test_plan_act_critic_at_least_as_good_as_plan_act PASSED [ 30%]
+tests/test_runner.py::test_runner_smoke_lite PASSED                      [ 38%]
+tests/test_tasks.py::test_task_bank_size PASSED                          [ 46%]
+tests/test_tasks.py::test_each_task_has_expected_answer PASSED           [ 53%]
+tests/test_tasks.py::test_arithmetic_tasks_use_calc PASSED               [ 61%]
+tests/test_tools.py::test_calc_basic PASSED                              [ 69%]
+tests/test_tools.py::test_calc_invalid_returns_err PASSED                [ 76%]
+tests/test_tools.py::test_lookup_returns_value PASSED                    [ 84%]
+tests/test_tools.py::test_search_returns_fact PASSED                     [ 92%]
+tests/test_tools.py::test_search_unknown_returns_no_info PASSED          [100%]
+
+============================== 13 passed in 0.56s ==============================
